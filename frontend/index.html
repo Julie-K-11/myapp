@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Application</title>
+</head>
+<style>
+    .container {
+        max-width: 400px;
+        padding: 20px;
+    }
+
+    .counterValue {
+        font-size: 42px;
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    .actionButtons, .newInput {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+        max-width: 450px;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        border: none;
+        border-radius: 10px;
+        background-color: #000000;
+        color: white;
+    }
+
+    input[type="number"] {
+        width: calc(90% - 100px);
+        padding: 10px;
+        font-size: 16px;
+        border: 1px solid #000000;
+        border-radius: 10px;
+    }
+
+</style>
+<body>
+    <h1 id="accountInfoLabel"></h1>
+    <button id="connectButton">Connect to DApp</button>
+
+
+    <div class="container">
+        <h1>Counter</h1>
+        
+        <div class="counterValue" id="counterDisplay">0</div>
+
+        <div class="newInput">
+            <input type="number" id="newValueInput" placeholder="Enter new value" min="0">
+            <button id="setButton">Set Value</button>
+        </div>
+
+        <div class="actionButtons">
+            <button id="incrementButton">Increment</button>
+            <button id="decrementButton">Decrement</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/gh/ethereum/web3.js/dist/web3.min.js"></script>
+    <script src="./index.js"></script>
+    
+</body>
+</html>
